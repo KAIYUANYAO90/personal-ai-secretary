@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleIdentifier</key>
+  <string>local.personal-agent.calendar-helper</string>
+  <key>CFBundleName</key>
+  <string>PersonalAgentCalendarHelper</string>
+  <key>NSCalendarsUsageDescription</key>
+  <string>个人 Agent 需要读取您的日历以精算今日空闲时间，并在您批准后写入日程事件。</string>
+  <key>NSCalendarsFullAccessUsageDescription</key>
+  <string>个人 Agent 需要读取您的日历以精算今日空闲时间，并在您批准后写入日程事件。</string>
+</dict>
+</plist>

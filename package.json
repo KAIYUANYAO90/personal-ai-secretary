@@ -1,0 +1,43 @@
+{
+  "name": "personal-ai-secretary",
+  "version": "1.0.0",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://github.com/KAIYUANYAO90/personal-ai-secretary",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/KAIYUANYAO90/personal-ai-secretary.git"
+  },
+  "description": "Local-first macOS Personal AI Secretary with L0/L1 privacy gate, offline Vision OCR, Apple Reminders & Calendar sync, multi-platform finance ledger, zero-token web watchers, and optional WeChat MCP integration.",
+  "keywords": [
+    "personal-agent",
+    "ai-secretary",
+    "local-first",
+    "privacy",
+    "macos",
+    "apple-reminders",
+    "apple-calendar",
+    "mcp",
+    "deepseek",
+    "wechat"
+  ],
+  "scripts": {
+    "init": "node src/init.mjs",
+    "start": "node src/server.mjs",
+    "cli": "node src/cli.mjs",
+    "mcp": "node src/mcp-server.mjs",
+    "test": "TZ=Asia/Shanghai node --test test/*.test.mjs",
+    "build:reminders": "./reminders-helper/build.sh",
+    "build:calendar": "./calendar-helper/build.sh",
+    "build:ocr": "mkdir -p build && swiftc -O ocr-helper/VisionOCR.swift -o build/vision-ocr -framework Vision -framework AppKit -framework Foundation",
+    "build:all": "npm run build:reminders && npm run build:calendar && npm run build:ocr",
+    "shortcut:setup": "node scripts/shortcut-setup.mjs",
+    "token:rotate": "node scripts/rotate-token.mjs",
+    "launch-agent:install": "node scripts/install-launch-agent.mjs",
+    "launch-agent:uninstall": "node scripts/install-launch-agent.mjs --uninstall",
+    "smoke": "node scripts/smoke-test.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

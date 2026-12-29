@@ -1,0 +1,60 @@
+{
+  "host": "127.0.0.1",
+  "port": 47321,
+  "token": "replace-with-a-random-hex-token-at-least-32-chars",
+  "timezone": "Asia/Shanghai",
+  "data_dir": "data",
+  "reminders": {
+    "list_name": "Agent 收件箱",
+    "helper_path": "build/reminders-helper"
+  },
+  "calendar": {
+    "calendar_name": "",
+    "helper_path": "build/calendar-helper"
+  },
+  "ocr": {
+    "helper_path": "build/vision-ocr"
+  },
+  "privacy": {
+    "level": "L1",
+    "cloud_enabled": false,
+    "require_confirmation": true,
+    "high_confidence_threshold": 0.85,
+    "keep_images_days": 7
+  },
+  "llm": {
+    "base_url": "https://api.deepseek.com",
+    "model": "deepseek-flash",
+    "api_key": "",
+    "thinking": false,
+    "timeout_ms": 35000
+  },
+  "inbox": {
+    "enabled": true,
+    "icloud_dir": "~/Library/Mobile Documents/com~apple~CloudDocs/PersonalAgent/Inbox",
+    "poll_interval_ms": 10000,
+    "remove_cloud_after_import": true
+  },
+  "proactive": {
+    "enabled": true,
+    "desktop_notifications": true,
+    "morning_brief_time": "08:30",
+    "evening_review_time": "21:00",
+    "day_end_time": "23:00",
+    "quiet_hours_start": "23:00",
+    "quiet_hours_end": "07:30",
+    "crunch_check_minutes": 30,
+    "buffer_minutes": 15,
+    "default_estimated_minutes": 30,
+    "use_ai_copy": true
+  },
+  "finance": {
+    "bills_inbox_dir": "~/Library/Mobile Documents/com~apple~CloudDocs/PersonalAgent/BillsInbox",
+    "monthly_budget": 0
+  },
+  "tools": {
+    "agent_reach_enabled": true,
+    "agent_reach_path": "~/.local/bin/agent-reach",
+    "scrapling_path": "~/.local/venvs/personal-agent-scrapling/bin/scrapling"
+  }
+}

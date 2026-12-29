@@ -1,0 +1,36 @@
+# Local secrets & user configuration (NEVER commit)
+config/
+!config/.gitkeep
+.env
+.env.*
+*.pem
+*.key
+
+# Private runtime data, SQLite DB, OCR screenshots, privacy vault & memory
+data/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+privacy_vault.json
+
+# macOS Swift build outputs & caches
+build/
+.build/
+*.swiftmodule
+
+# Logs & temporary artifacts
+*.log
+npm-debug.log*
+.archify/
+tmp/
+.tmp/
+
+# OS & editor files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.idea/
+.vscode/
+*.swp

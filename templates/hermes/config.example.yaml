@@ -1,0 +1,19 @@
+# Hermes Agent MCP Configuration Snippet for Personal AI Secretary
+# Copy into ~/.hermes/config.yaml and replace /ABS/PATH/TO/personal-ai-secretary with your clone path.
+# Put DEEPSEEK_API_KEY in ~/.hermes/.env (chmod 600) — never hardcode API keys here.
+
+model:
+  default: deepseek-flash
+  provider: deepseek
+
+mcp_servers:
+  personal-core:
+    command: node
+    args:
+      - /ABS/PATH/TO/personal-ai-secretary/src/mcp-server.mjs
+    env:
+      PERSONAL_AGENT_CONFIG: /ABS/PATH/TO/personal-ai-secretary/config/local.json
+    timeout: 60
+
+# Security tip: Keep terminal/file tools disabled on WeChat/IM channels so the bot
+# can only act through the 14 audited personal-core MCP tools.
